@@ -8,7 +8,7 @@ module.exports = {
       config: {
         repository: {
           owner: 'Abdeval',
-          name: 'github-repo-name'
+          name: 'first-electron-app'
         },
         prerelease: false,
         draft: true
